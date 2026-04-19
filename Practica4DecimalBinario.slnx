@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Practica4DecimalBinario/Practica4DecimalBinario.vcxproj" />
+</Solution>
